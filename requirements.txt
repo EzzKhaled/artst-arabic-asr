@@ -1,0 +1,7 @@
+onnxruntime>=1.17
+transformers>=4.40,<5
+sentencepiece
+numpy
+soundfile
+librosa
+gradio>=4.0
