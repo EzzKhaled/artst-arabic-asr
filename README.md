@@ -123,7 +123,7 @@ Open `Paper3_ArTST_Phase2_Submit.ipynb` in Google Colab or Kaggle (a free T4 GPU
 | What | Where |
 |---|---|
 | Fine-tuned checkpoint and ONNX folder | [Google Drive](https://drive.google.com/drive/folders/1mQ6qvrHIuLL1RwFqtKwEoNY1mlO_DzvS?usp=drive_link) |
-| Companion repository (distilled Whisper, Paper 2) | [Whisper-Student](https://github.com/EzzKhaled/Whisper-Student) |
+|  Companion repository (ArTST, Paper 3) | [artst-arabic-asr](https://github.com/EzzKhaled/artst-arabic-asr) |
 
 ## References
 
